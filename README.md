@@ -1,6 +1,6 @@
 # AA 启动器 · 可公开源码
 
-《蔚蓝档案》二创工具 AzureArchive 的安卓启动器，基于开源项目
+《蔚蓝档案》二创工具 AzureArchive 安卓端 1.0 版本的 mod 启动器，基于开源项目
 [FusionCore](https://github.com/All-Of-Us-Mods/FusionCore) 改写。
 
 ## 这个仓库里有什么
