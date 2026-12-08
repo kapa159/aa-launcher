@@ -22,6 +22,32 @@
 
 > 因此本仓库**不能独立编译出可用应用**，这里发布的是可公开的那部分源码。
 
+## 免责声明 / Disclaimer
+
+本项目是《蔚蓝档案》的**非官方**二创工具，与 NEXON Korea Corp.、NEXON Games Co., Ltd.、
+Yostar, Inc.、NAT GAMES Co., Ltd. 及上海星啸网络科技有限公司**没有任何关联、授权或背书关系**。
+
+本仓库**不包含、不托管、不提供下载**任何游戏本体、素材、资源包或数据。资源包由使用者自行获取
+并通过本工具导入，其内容与本项目无关。
+
+《蔚蓝档案》/「Blue Archive」/「ブルーアーカイブ」及其全部游戏素材、角色、美术、音频的著作权与
+商标权，均归上述权利人所有。
+
+本项目仅供**学习与交流**使用，禁止任何商业用途。使用者应自行确保其行为符合所在地法律法规；
+因使用本项目产生的任何直接或间接后果，由使用者自行承担。
+
+---
+
+This is an **unofficial** fan-made tool for Blue Archive. It is **not affiliated with, endorsed by,
+or connected to** NEXON Korea Corp., NEXON Games Co., Ltd., Yostar, Inc., NAT GAMES Co., Ltd., or
+Shanghai Xingxiao Network Technology Co., Ltd.
+
+This repository contains **no game assets, resources, or data**, and provides no download for any of
+them. Resource packs are obtained by users independently and imported through this tool.
+
+All game assets and trademarks are the property of their respective owners. This project is for
+**learning and non-commercial use only**. Use at your own risk.
+
 ## 许可证
 
 GPL-3.0，沿袭上游 FusionCore。见 [LICENSE](LICENSE)。
